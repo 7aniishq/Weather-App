@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+/* Search Section */
+.search {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+button {
+    padding: 10px 15px;
+    background: #4facfe;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #00f2fe;
+}
+
+/* Result Section */
+.result h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+#temp {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #4facfe;
+}
+
+#desc {
+    text-transform: capitalize;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.extra-info {
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #555;
+}
