@@ -1,5 +1,5 @@
 # 🌤️ Simple Weather App
-A clean, minimalist weather application built with HTML, CSS, and Vanilla JavaScript.
+A clean, minimalist weather application built with HTML, CSS, and JavaScript.
 
 ## Features
 * Real-time weather data from OpenWeatherMap API.
@@ -15,3 +15,4 @@ A clean, minimalist weather application built with HTML, CSS, and Vanilla JavaSc
 1. Clone the repository.
 2. Open `index.html` in your browser.
 3. Enter your OpenWeatherMap API key in `script.js`.
+
